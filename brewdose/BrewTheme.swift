@@ -43,4 +43,3 @@ struct BrewPage<Content: View>: View {
         )
     }
 }
-

@@ -2,7 +2,6 @@ import Foundation
 import SwiftData
 import CoreLocation
 
-
 @Model
 class CoffeeSpot {
     var name: String
@@ -12,10 +11,6 @@ class CoffeeSpot {
     var latitude: Double
     var longitude: Double
     var notes: String
-
-    
-    @Relationship(deleteRule: .nullify, inverse: \Recipe.spot)
-    var recipes: [Recipe] = []
 
     init(name: String, kind: String, address: String, phone: String, latitude: Double, longitude: Double, notes: String = "") {
         self.name = name
@@ -27,12 +22,10 @@ class CoffeeSpot {
         self.notes = notes
     }
 
-    
     var coordinate: CLLocationCoordinate2D {
         return CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
     }
 
-    
     var iconName: String {
         if kind == "Bean Shop" {
             return "bag.fill"

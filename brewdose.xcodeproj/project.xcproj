@@ -41,7 +41,7 @@
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription": "BrewDose uses your location to show coffee spots near you and to give you directions.",
+        "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription": "BrewDose uses your location to show where you are on the coffee map.",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]": "YES",

@@ -4,7 +4,6 @@ import UserNotifications
 
 @main
 struct BrewDoseApp: App {
-
     class NotificationDelegate: NSObject, UNUserNotificationCenterDelegate {
         func userNotificationCenter(_ center: UNUserNotificationCenter,
                                     willPresent notification: UNNotification,
